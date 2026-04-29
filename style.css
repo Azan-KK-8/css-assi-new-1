@@ -1,0 +1,157 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    padding: 0;
+    margin: 0;
+}
+nav{
+    height: 80px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    color: black;
+}
+.logo{
+    margin-left: 5rem;
+    letter-spacing: 1px;
+    font-size: 30px;
+    font-weight: 700;
+    color: rgb(0, 97, 97);
+}
+.Azan{
+    display: flex;
+    list-style: none;
+    padding: 1rem;
+    gap: 50px;
+}
+.Azan li a{
+    text-decoration: none;
+    color: rgb(34, 32, 32);
+    font-size: 18px;
+    transition: 0.7s;
+}
+.Azan li a:hover{
+    text-shadow: 0 0 10px rgb(0, 97, 97);
+    color: rgb(0, 97, 97);
+}
+.bb button{
+    margin-right: 8rem;
+    width: 95px;
+    height: 40px;
+    background-color: rgb(0, 97, 97);
+    border: none;
+    color: white;
+    font-weight: 600;
+    border-radius: 12px ;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.bb button:hover{
+         transform: scale(1.1);
+         box-shadow: 0 0 15px rgb(0, 97, 97);
+}
+span{
+    color: rgb(0, 97, 97);
+}
+.About{
+    margin-left: 260px;
+}
+.About h1{
+    width: 400px;
+    font-size: 40px;
+}
+.About p{
+    width: 500px;
+    font-size: 16px;
+}
+.About button{
+    background-color: rgb(0, 97, 97);
+     color: rgb(255, 255, 255);
+     width: 100px;
+      height: 40px;
+      border:none;
+      border-radius: 15px;
+      font-weight: 600;
+        cursor: pointer;
+    transition: 0.5s;
+}
+.About button:hover{
+    transform: scale(1.2);
+    box-shadow: 0 0 15px rgb(0, 97, 97);
+}
+.Image{
+    width: 400px;
+    margin-left: 600px;
+    margin-top: -270px;
+}
+.Text1{
+    text-align: center;
+}
+.brand{
+    width: 150px;
+    display: flex;
+   margin-left: 20%;  
+   gap: 38px;
+}
+.brand img{
+    width: 150px;  
+}
+.About2{
+    text-align: center;
+}
+.About2 h2{
+    font-size: 20px;
+    color: gold;
+}
+.About2 h1{
+    font-size: 25px;
+}
+.About2 p{
+    font-size: 17px;
+}
+.container{
+    width: 1250px;
+    height: 350px;
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+}
+.container div{
+    margin-top: 30px;
+    height: 350px;
+    width: 380px;
+}
+div img{
+    width: 100px;
+}
+div h1{
+    font-size: 23px;
+}
+.Image2{
+    width: 550px;
+    margin-left: 160px;
+}
+.About3{
+    width: 500px;
+    height: 400px;
+    margin-left: 750px;
+    margin-top: -430px;
+}
+.About3 h3{
+    color: gold;
+}
+.About3 h1{
+    font-size: 35px;
+    width: 350px;
+}
+.About3 button{
+      width: 95px;
+    height: 40px;
+    color: white;
+    background-color: rgb(0, 97, 97);
+    border: none;
+    cursor: pointer;
+    border-radius: 15px;
+}
